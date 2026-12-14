@@ -1,0 +1,4 @@
+// The Product Photo Prompt Formula — entry point. Running this file prints the entry text.
+const entry: string = "FORMULA: \"[Product + material + color + detail] centered on [background], [camera angle], [lens/aperture], [lighting setup], [style], [one prop or none], true color, tack-sharp label, shadow, no hands, text, watermark, distortion, or messy reflections.\"\nDefaults: seamless warm-ivory background; 45° hero angle, slightly above eye level; 85mm, f/8; large softbox camera-left, white fill card right, rim light behind; premium minimal e-commerce; 1:1 crop.\nEXAMPLE: \"Matte-black glass perfume bottle, gold cap, centered on seamless warm-ivory background, 45° hero angle slightly above eye level, 85mm f/8, large softbox left, fill card right, rim light behind, premium minimal e-commerce, no props, true color, tack-sharp label, shadow, no hands, text, watermark, distortion, or messy reflections.\"";
+
+console.log(entry);
